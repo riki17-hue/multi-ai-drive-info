@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>개인정보처리방침 | Multi AI Drive</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#182f36;background:#f7f9f6;font:17px/1.8 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}main,nav,footer{max-width:800px;margin:auto;padding:25px 6%}@media(min-width:900px){main,nav,footer{padding-inline:28px}}nav,footer{display:flex;gap:16px;justify-content:space-between;align-items:center;flex-wrap:wrap;font-size:15px}nav{border-bottom:1px solid #cad8d6}a{color:#046455;text-underline-offset:4px}nav b{font-size:19px}small{font-weight:700;color:#046455;letter-spacing:.12em}h1{font-size:clamp(29px,5vw,46px);line-height:1.28;letter-spacing:-.045em;margin:16px 0 24px}h2{font-size:22px;margin:34px 0 8px}p{margin:0 0 14px}aside{margin:30px 0;padding:20px;background:#e2f1ea;border-left:4px solid #087563}footer{border-top:1px solid #cad8d6}code{font-size:.9em}
+</style>
+<nav><b>Multi AI Drive</b><a href="index.html">서비스 소개</a></nav>
+<main><small>Multi AI Drive</small><h1>개인정보처리방침</h1>
+<p>이 방침은 Multi AI Drive의 기기 업로드와 서버 기반 연구 자료 보관 기능에 적용됩니다. 운영자는 이 도구를 자신의 Google 계정으로 사용합니다.</p>
+<h2>Google에서 접근하는 정보와 목적</h2>
+<p><code>drive.file</code> 권한으로 앱이 만들거나 사용자가 앱에 허용한 파일과 폴더를 조회하고 자료를 저장합니다. 파일과 시험 백업을 다시 읽어 업로드 및 복원 결과를 검증할 수 있습니다.</p>
+<p>서버 연동은 <code>drive.metadata.readonly</code> 권한도 사용합니다. 이 권한은 Drive 전체의 메타데이터를 조회할 수 있습니다. 파일명, 식별자, 상위 폴더, 소유·공유 상태, 접근 가능 여부, 크기 및 체크섬을 확인해 잘못된 경로와 중복, 기존 자료 변경을 감지합니다. 이 권한 자체로 모든 파일의 본문을 읽을 수는 없습니다.</p>
+<h2>보관 위치와 보안</h2>
+<p>Google OAuth 인증 정보는 연결된 기기 또는 AWS 서버에 저장합니다. Windows 등록 도구는 사용자 계정의 암호화 기능을 사용하고 AWS는 인증 파일의 접근 권한을 제한합니다. 기존 기기 업로드 기능은 해당 기기의 앱 설정에 연결 정보를 보관합니다. 전송에는 HTTPS를 사용합니다.</p>
+<p>사용자가 올린 문서, 압축 파일과 서버에서 암호화한 백업은 해당 사용자의 Drive에 보관합니다. 동기화와 복원 검증에 필요한 파일 지문·경로·처리 기록은 기기 또는 서버에 남을 수 있습니다.</p>
+<h2>제공 및 이용 제한</h2>
+<p>Google은 인증과 파일 보관을, AWS는 서버 처리와 보관을 담당합니다. 별도 Obsidian Sync를 사용하면 사용자가 지정한 노트가 해당 서비스와 연결 기기에 전송됩니다. Google 인증 정보와 Drive 파일 목록은 동기화 노트에 포함하지 않습니다.</p>
+<p>Google API에서 얻은 정보를 판매하거나 광고, 범용 AI 모델 학습에 사용하지 않습니다. Google 사용자 데이터 이용과 이전에는 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>의 제한적 사용 요건을 적용합니다.</p>
+<h2>보유 기간, 권한 철회와 삭제</h2>
+<p>인증 정보는 연결을 유지하는 동안 사용합니다. <a href="https://myaccount.google.com/connections">Google 계정 연결 관리</a>에서 접근을 철회할 수 있습니다. 철회 후에는 자동 작업을 중지하고 각 기기와 서버의 저장된 인증 정보를 별도로 삭제해야 합니다.</p>
+<p>자료와 검증 기록은 운영자가 삭제할 때까지 보관합니다. 연결 해제 시 기존 파일은 자동 삭제되지 않습니다. 삭제하려면 Drive와 휴지통, 기기, AWS의 백업과 동기화 보관함에 남은 사본을 각각 확인해 삭제합니다.</p>
+<h2>문의</h2><p>정보 열람, 정정, 삭제와 관련한 문의는 Google OAuth 동의 화면에 표시되는 Multi AI Drive 사용자 지원 이메일로 보낼 수 있습니다.</p></main>
+<footer><span>Multi AI Drive</span><a href="privacy.html">개인정보처리방침</a></footer></html>
